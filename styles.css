@@ -219,6 +219,16 @@ pre code,code{font-family:var(--mono);font-size:13.5px;line-height:1.55}
 .hljs-meta{color:#b5651d}
 .hljs-params{color:var(--ink)}
 
+/* ---------- sponsor / advertisement ---------- */
+.promo{border:1.5px solid var(--accent);border-radius:var(--radius);background:var(--accent-wash);padding:20px 24px;margin-top:48px}
+.promo-tag{display:block;font-family:var(--mono);font-size:10px;letter-spacing:.18em;text-transform:uppercase;color:var(--accent);margin-bottom:12px}
+.promo-body{display:flex;align-items:center;gap:24px;flex-wrap:wrap}
+.promo-text{flex:1;min-width:240px}
+.promo-name{font-family:var(--serif);font-weight:600;font-size:22px;line-height:1.1;margin:0 0 6px;color:var(--ink);letter-spacing:-.01em}
+.promo-tagline{font-style:italic;font-weight:500;font-size:18px;color:var(--accent)}
+.promo-desc{margin:0;color:var(--ink-2);font-size:14.5px;line-height:1.55;max-width:66ch}
+.promo-cta{flex-shrink:0;white-space:nowrap;text-decoration:none;display:inline-block}
+
 /* ---------- footer ---------- */
 .foot{border-top:1.5px solid var(--ink);margin-top:40px;padding:24px 32px;display:flex;flex-wrap:wrap;gap:8px;
   justify-content:space-between;font-family:var(--mono);font-size:12px;color:var(--muted);letter-spacing:.01em}
